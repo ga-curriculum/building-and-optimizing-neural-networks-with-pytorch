@@ -1,36 +1,34 @@
 <h1>
   <span class="prefix"></span>
-  <span class="headline">NLP and LLMs - Foundations of NLP</span>
+  <span class="headline">Building-and-Optimizing-Neural-Networks-with-Pytorch</span>
 </h1>
 
 ## About
-NLP foundations introduces various ways to represent text numerically including word vectors and text embeddings. 
+Building Neural Networks with PyTorch is a foundational aspect of deep learning, a branch of artificial intelligence that uses interconnected layers of mathematical computations to mimic the behavior of the human brain. This process leverages PyTorch, a versatile and dynamic framework, to design, train, and optimize neural networks for solving complex problems such as image recognition, natural language understanding, and predictive modeling.
 
 ## Learning Objectives
 
 *You will be able to:*
 
-- Define common use cases for text data.
-- Describe the evolution of text representation from traditional methods to embeddings.
-- Apply CountVectorizer, TF-IDF to complete a sentiment analysis of customer reviews.
-- Compare two embedding methods, Word2Vec and BERT, using customer reviews.
-- Discuss real-world considerations for embedding selection.
+- Learn PyTorch basics (tensors, DataLoaders, Transforms)
+- Define and implement deep neural networks (DNNs) 
+- Implement regression and classification models using PyTorch
+- Explore model optimization: loss functions, gradient descent, and backpropagation.
 
 ## Content
 
 | Topic |  About |
 | ------ | ------ |
-| [Full Lesson Deck](https://git.generalassemb.ly/modular-curriculum-all-courses/dsb-nlp-template/tree/master/01-slides) | To be used for the full session, includes the labs below  |
-|  [text-frequency.ipynb](https://git.generalassemb.ly/modular-curriculum-all-courses/dsb-nlp-template/tree/master/02-text-frequency) | First code-a-long and mini-lab  |
-|  [embeddings.ipynb](https://git.generalassemb.ly/modular-curriculum-all-courses/dsb-nlp-template/tree/master/03-embeddings) | Second code-a-long |
+| [Full Lesson Deck](https://docs.google.com/presentation/d/1nogK4vwGvFcxUwSJIKZVYcBSRy1FRt74Xjh5QGq9Bm8/edit?usp=sharing) | To be used for the full session, includes the labs below  |
+|  [PyTorch Ecosystem](./pytorch-ecosystem.ipynb) | Introduction to PyTorch and its ecosystem  |
+| [Building Basic Feed-Forward Neural Network Models](./feedforward-models.ipynb) |  Hands-on implementation of regression and classification models | [Optimization](./optimization.ipynb) | Understanding loss functions, gradient descent, and backpropagation  |
+| [Lab](./lab.ipynb) | Practical application and problem-solving session |
 
 
 
 ## Prerequisites
-- Write and run Python code in a Jupyter notebook.
-- Create basic Python functions.
-- Import and use `pandas` and `numpy`.
-- Understand, run, and evaluate classification models and metrics in scikit-learn.
+- Basic Python programming
+- Prior exposure to Machine Learning concepts (e.g. linear regression, logistic regression)
 
 ## References
 
