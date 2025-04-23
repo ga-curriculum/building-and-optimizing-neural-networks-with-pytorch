@@ -32,14 +32,14 @@ Building Neural Networks with PyTorch is a foundational aspect of deep learning,
 
 ## References
 
-📖 [Reference Materials](./references/README.md)
+📖 [Reference Materials]()
 
 ## Important note
 Please ignore the `_layouts` folder and the `config.yml` file in the root of this repo.  They are needed to make sure the repo renders well; please don't change them or delete them and your repo will work fine :)
 
 ---
 
-#### [Instructor-only resources](https://drive.google.com/drive/folders/11RRHpnnKbtMHJp6X21gSzyUslBdvQVZM?usp=drive_link)
+#### [Instructor-only resources]()
 
 
 
