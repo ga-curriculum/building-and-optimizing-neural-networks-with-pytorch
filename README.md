@@ -20,9 +20,9 @@ Building Neural Networks with PyTorch is a foundational aspect of deep learning,
 | Topic |  About |
 | ------ | ------ |
 | [Full Lesson Deck](https://docs.google.com/presentation/d/1nogK4vwGvFcxUwSJIKZVYcBSRy1FRt74Xjh5QGq9Bm8/edit?usp=sharing) | To be used for the full session, includes the labs below  |
-|  [PyTorch Ecosystem](./pytorch-ecosystem.ipynb) | Introduction to PyTorch and its ecosystem  |
-| [Building Basic Feed-Forward Neural Network Models](./feedforward-models.ipynb) |  Hands-on implementation of regression and classification models | [Optimization](./optimization.ipynb) | Understanding loss functions, gradient descent, and backpropagation  |
-| [Lab](./lab.ipynb) | Practical application and problem-solving session |
+|  [PyTorch Ecosystem](https://colab.research.google.com/github/ga-curriculum/building-and-optimizing-neural-networks-with-pytorch/blob/main/02-pytorch-ecosystem/pytorch-ecosystem.ipynb){:target="_blank"} | Introduction to PyTorch and its ecosystem  |
+| [Building Basic Feed-Forward Neural Network Models](https://colab.research.google.com/github/ga-curriculum/building-and-optimizing-neural-networks-with-pytorch/blob/main/03-feedforward-models/feedforward-models.ipynb){:target="_blank"} |  Hands-on implementation of regression and classification models | [Optimization](https://colab.research.google.com/github/ga-curriculum/building-and-optimizing-neural-networks-with-pytorch/blob/main/04-optimization/optimization.ipynb){:target="_blank"} | Understanding loss functions, gradient descent, and backpropagation  |
+| [Lab](https://github.com/ga-curriculum/building-and-optimizing-neural-networks-with-pytorch){:target="_blank"} | Practical application and problem-solving session |
 
 
 
